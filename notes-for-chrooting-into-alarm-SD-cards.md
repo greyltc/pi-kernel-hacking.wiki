@@ -15,9 +15,9 @@ sudo arch-chroot ${MNT_TARGET} bash
 then to leave it:
 ```
 #!/usr/bin/env bash
+exit
 MNT_TARGET=/mnt
 SDCARD_DEV=/dev/sdf
-exit
 sudo umount ${MNT_TARGET}/boot
 sudo umount ${MNT_TARGET}
 sudo eject ${SDCARD_DEV}
